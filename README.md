@@ -1,3 +1,8 @@
+> **This is not the judged build.** The SealReady Check entry (DoraHacks build 57503) is
+> **https://github.com/ezduzit501/sealready-check-x402**: the x402 pay-per-check API with 26 tests, a
+> live demo and real testnet USDC settlements. This repo holds an earlier 48-line Soroban escrow
+> prototype and its testnet deployment record (`contract.json`), kept for transparency only.
+
 # SealReady Check via x402
 
 Agents pay cents per eligibility check.
